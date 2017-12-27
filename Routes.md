@@ -1,0 +1,42 @@
+Routes
+
+## Front End
+```/login
+/signup
+/welcome - main intro page
+/search - search/maps/listings page
+/rooms/:room_id - room show page
+/rooms/new - create new room
+/users/:user_id - user profile page
+```
+## Back End
+
+### Users
+```GET /api/user/:id - user profile show page
+POST /api/users/ - sign up
+```
+
+### Rooms
+```GET /api/rooms/:id - room show page
+GET /api/rooms - filtered search results
+POST /api/rooms - create new room listing
+PATCH /api/rooms/:id - edit a room listing
+DELETE /api/rooms/:id - delete a room listing
+```
+
+### Bookings
+```GET /api/rooms/:id/bookings - get bookings for a room
+GET /api/user/:id/bookings - get all bookings for a user
+POST /api/rooms/:id/bookings - request booking for a room
+DELETE /api/bookings/:id - cancel booking
+PATCH /api/bookings/:id - approve/deny/edit a booking
+```
+
+### Reviews
+```GET /api/rooms/:id/reviews
+GET /api/users/:id/reviews
+POST /api/rooms/:id/reviews
+POST /api/users/:id/reviews
+DELETE /api/reviews/:id
+PATCH /api/reviews/:id
+```
