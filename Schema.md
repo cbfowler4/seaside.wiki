@@ -45,7 +45,8 @@
 | renter_id     | integer       |
 | house_id      | integer       |
 | start_date    | date          |
-| end_date      | date          |  
+| end_date      | date          |
+| status        | string        |  
 | status        | string        |
 | timestamp     | timestamp     |
 
