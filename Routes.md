@@ -33,10 +33,10 @@ PATCH /api/bookings/:id - approve/deny/edit a booking
 ```
 
 ### Reviews
-```GET /api/rooms/:id/reviews
-GET /api/users/:id/reviews
-POST /api/rooms/:id/reviews
-POST /api/users/:id/reviews
-DELETE /api/reviews/:id
-PATCH /api/reviews/:id
+```GET /api/rooms/:id/reviews - get all reviews for a room
+GET /api/users/:id/reviews - get all reviews for a user
+POST /api/rooms/:id/reviews - create review for a room
+POST /api/users/:id/reviews - create review for a user
+DELETE /api/reviews/:id - delete comment (admin)
+PATCH /api/reviews/:id - edit review
 ```
