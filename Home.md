@@ -1,6 +1,6 @@
-Welcome to the beachBnB wiki!<br>
+Welcome to the Seaside wiki!<br>
 
-[beachBnB Heroku]()<br>
+[Seaside Heroku]()<br>
 
 [MVP list](mvp-list)<br>
 
