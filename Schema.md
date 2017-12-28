@@ -5,7 +5,6 @@
 | email         | string        | 
 | fname         | string        | 
 | lname         | string        |
-| image_url     | string        |
 | host          | boolean       | 
 | pwd_digest    | string        | 
 | session_token | string        | 
@@ -69,5 +68,6 @@
 | owner_id      | integer       |
 | text          | string        |
 | url           | string        |
+| main_display  | boolean       |
 | timestamp     | timestamp     |
 
