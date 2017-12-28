@@ -6,7 +6,7 @@
                last_name: "Fowler", 
                email: "fake@gmail.com", 
                phone: "860-123-1234", 
-               image_url: "cat.img",
+               picture_ids: [1,2,4],
              }
            },
            
@@ -24,7 +24,6 @@
               cancellation: "flexible",
               description: "This home is a beautiful 14th century beach house with
               with views of the gorgeous long island sound"
-              image_url: "sanddollarway.jpg",
               amenities: {
                  kitchen: true,
                  wifi: false,
@@ -35,6 +34,7 @@
               },
               booking_ids: [1, 2, 3, 4, 5, 6]
               review_ids: [1, 2, 3, 4, 5, 6]
+              picture_ids: [5,7,12,14]
             }
         },
 
@@ -69,5 +69,18 @@
   ui: { 
     login_modal: false,
     signup modal: false},
+    filters: { 
+      bounds: {
+        north: 42.234,
+        east: 72.434,
+        south: 42.048,
+        west: 72.893
+      }
+      price: {
+        max_price: 200,
+        min_price: 100
+      }
+    }
+  }
 }
 ```
