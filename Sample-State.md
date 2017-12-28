@@ -69,17 +69,16 @@
   ui: { 
     login_modal: false,
     signup modal: false},
-    filters: { 
-      bounds: {
-        north: 42.234,
-        east: 72.434,
-        south: 42.048,
-        west: 72.893
-      }
-      price: {
-        max_price: 200,
-        min_price: 100
-      }
+  filters: { 
+    bounds: {
+      north: 42.234,
+      east: 72.434,
+      south: 42.048,
+      west: 72.893
+    }
+    price: {
+      max_price: 200,
+      min_price: 100
     }
   }
 }
