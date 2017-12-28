@@ -18,6 +18,12 @@ GET /api/user/:id - user profile show page
 POST /api/users/ - sign up
 ```
 
+### Session
+```
+POST /api/session/ - login
+DELETE /api/session/ - logout
+```
+
 ### Rooms
 ```
 GET /api/rooms/:id - room show page
