@@ -69,6 +69,7 @@
   ui: { 
     login_modal: false,
     signup modal: false},
+
   filters: { 
     bounds: {
       north: 42.234,
